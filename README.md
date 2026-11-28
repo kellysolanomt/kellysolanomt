@@ -1,5 +1,7 @@
 # 💫 About Me:
-💻 I'm a student of Systems and Computing Enginering<br>💡I'm currently learning Cloud Computing
+💻 Student of Systems and Computing Enginering at UNAL <br/>
+🚀 AI Engineer at Salesforce <br/>
+💡I'm currently learning Cloud Computing
 
 
 ## 🌐 Socials:
